@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.20.1](https://github.com/promhippie/dockerhub_exporter/compare/v2.20.0...v2.20.1) (2026-11-30)
+
+### Bugfixes
+
+* **build:** pass GOARM for arm/v6 and arm/v7 docker builds ([f36ec1e](https://github.com/promhippie/dockerhub_exporter/commit/f36ec1ef72596af99cbf4e89f459b21633941aa6))
+
 ## [2.20.0](https://github.com/promhippie/dockerhub_exporter/compare/v2.19.4...v2.20.0) (2026-11-23)
 
 ### Features
