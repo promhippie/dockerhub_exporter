@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.21.0](https://github.com/promhippie/dockerhub_exporter/compare/v2.20.1...v2.21.0) (2026-12-07)
+
+### Features
+
+* **minor:** update alpine docker tag to v3.25 ([#497](https://github.com/promhippie/dockerhub_exporter/issues/497)) ([3f6c439](https://github.com/promhippie/dockerhub_exporter/commit/3f6c439674df111709079997ab4cccf4c22361d2))
+
 ## [2.20.1](https://github.com/promhippie/dockerhub_exporter/compare/v2.20.0...v2.20.1) (2026-11-30)
 
 ### Bugfixes
