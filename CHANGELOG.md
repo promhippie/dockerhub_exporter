@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.23.0](https://github.com/promhippie/dockerhub_exporter/compare/v2.22.0...v2.23.0) (2026-12-21)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.16.0 ([#524](https://github.com/promhippie/dockerhub_exporter/issues/524)) ([c958448](https://github.com/promhippie/dockerhub_exporter/commit/c9584487aa38b75e2ae12f219926fa902fcd7704))
+
+### Bugfixes
+
+* **deps:** update docker digests ([#518](https://github.com/promhippie/dockerhub_exporter/issues/518)) ([f26cafa](https://github.com/promhippie/dockerhub_exporter/commit/f26cafab5d12102dbee7d8db4c1b30620692cffe))
+* **deps:** update golang:1.27.5-alpine docker digest to 5f45016 ([#519](https://github.com/promhippie/dockerhub_exporter/issues/519)) ([acfdd59](https://github.com/promhippie/dockerhub_exporter/commit/acfdd592ef8e72773126e03e4cb5caa3236b0dd6))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([7952071](https://github.com/promhippie/dockerhub_exporter/commit/79520715b03bc38a80b19265004167af962c5843))
+
 ## [2.22.0](https://github.com/promhippie/dockerhub_exporter/compare/v2.21.0...v2.22.0) (2026-12-15)
 
 ### Features
