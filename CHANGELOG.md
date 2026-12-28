@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.24.0](https://github.com/promhippie/dockerhub_exporter/compare/v2.23.0...v2.24.0) (2026-12-28)
+
+### Features
+
+* **minor:** update module github.com/urfave/cli/v3 to v3.17.0 ([#534](https://github.com/promhippie/dockerhub_exporter/issues/534)) ([1dfcc15](https://github.com/promhippie/dockerhub_exporter/commit/1dfcc155a501b6a572176d1825705205743a95f4))
+
+### Bugfixes
+
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.1 ([#527](https://github.com/promhippie/dockerhub_exporter/issues/527)) ([15727ee](https://github.com/promhippie/dockerhub_exporter/commit/15727ee8aa9f3b5c49ec2ed4a18b0d1f7d2041c0))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.2 ([#530](https://github.com/promhippie/dockerhub_exporter/issues/530)) ([fe5403a](https://github.com/promhippie/dockerhub_exporter/commit/fe5403a623e5e107af23933034be4a4f0e7bef39))
+* **patch:** update module github.com/urfave/cli/v3 to v3.16.3 ([#533](https://github.com/promhippie/dockerhub_exporter/issues/533)) ([5519b5c](https://github.com/promhippie/dockerhub_exporter/commit/5519b5c2a1deff80199da80f86988423ba76bfc8))
+* **patch:** update module github.com/urfave/cli/v3 to v3.17.1 ([#536](https://github.com/promhippie/dockerhub_exporter/issues/536)) ([7512fad](https://github.com/promhippie/dockerhub_exporter/commit/7512fad7212fdac34a1c27405e26e5af7641a8c8))
+
 ## [2.23.0](https://github.com/promhippie/dockerhub_exporter/compare/v2.22.0...v2.23.0) (2026-12-21)
 
 ### Features
